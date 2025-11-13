@@ -1,0 +1,1 @@
+<html><head><script>localStorage.removeItem('jwtToken');localStorage.removeItem('hasPlataformToken');window.location.href = 'loja.php?loja=1374713';</script></head><body></body></html>

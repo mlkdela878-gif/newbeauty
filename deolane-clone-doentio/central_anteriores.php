@@ -1,0 +1,1 @@
+<html><head><script>window.parent.location.href='https://www.deolanebeauty.com.br/my-account/login?loja=1374713&origem=central&f=&id_pedido=&1ab2639b93f4fae4868f646449a07bda';</script></head><body></body></html>
